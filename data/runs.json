@@ -3553,5 +3553,48 @@
    "discord"
   ],
   "budget_left": 19
+ },
+ {
+  "ts": "2026-11-28T22:48:00Z",
+  "status": "ok",
+  "searches": 2,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "16 Suchen übrig (SerpApi-Konto), 5 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "PH1",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 1150.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Qatar Airways"
+    ]
+   },
+   {
+    "variant": "VN1",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "VN",
+    "status": "ok",
+    "total": 972.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Emirates"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 16
  }
 ]
