@@ -3665,5 +3665,51 @@
    "discord"
   ],
   "budget_left": 14
+ },
+ {
+  "ts": "2026-11-29T23:09:37Z",
+  "status": "ok",
+  "searches": 2,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "10 Suchen übrig (SerpApi-Konto), 3 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "D1",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 1097.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Condor",
+     "Etihad",
+     "Malaysia Airlines"
+    ]
+   },
+   {
+    "variant": "LF3",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 931.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Etihad",
+     "Garuda Indonesia"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 10
  }
 ]
