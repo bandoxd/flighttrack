@@ -3711,5 +3711,102 @@
    "discord"
   ],
   "budget_left": 10
+ },
+ {
+  "ts": "2026-11-30T16:57:26Z",
+  "status": "ok",
+  "searches": 6,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "250 Suchen übrig (SerpApi-Konto), 1 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "TH1",
+    "out": "2027-04-05",
+    "ret": "2027-05-05",
+    "recheck": true,
+    "trip": "TH",
+    "status": "ok",
+    "total": 532.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Oman Air"
+    ]
+   },
+   {
+    "variant": "PH1",
+    "out": "2027-04-15",
+    "ret": "2027-05-15",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 1051.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Qatar Airways"
+    ]
+   },
+   {
+    "variant": "V3",
+    "out": "2027-04-27",
+    "ret": "2027-05-27",
+    "recheck": false,
+    "trip": "ID",
+    "status": "ok",
+    "total": 847.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "C1",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 842.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates",
+     "Garuda Indonesia"
+    ]
+   },
+   {
+    "variant": "D2",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 981.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Etihad",
+     "Malaysia Airlines"
+    ]
+   },
+   {
+    "variant": "PH3",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 1058.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Etihad"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 250
  }
 ]
