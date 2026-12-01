@@ -2917,5 +2917,164 @@
   "notified": false,
   "key": "88f635c0224c16c0",
   "duplicate": true
+ },
+ {
+  "ts": "2026-12-01T07:44:47Z",
+  "variant": "C3",
+  "out": "2027-05-05",
+  "ret": "2027-06-04",
+  "offer": {
+   "price": 818.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Oman Air",
+      "flight_number": "WY 118",
+      "from": "FRA",
+      "dep": "2027-05-05 19:30",
+      "to": "MCT",
+      "arr": "2027-05-06 04:05",
+      "duration_min": 395,
+      "overnight": true
+     },
+     {
+      "airline": "Oman Air",
+      "flight_number": "WY 849",
+      "from": "MCT",
+      "dep": "2027-05-07 01:45",
+      "to": "CGK",
+      "arr": "2027-05-07 12:55",
+      "duration_min": 490,
+      "overnight": true
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "MCT",
+      "duration_min": 1300,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 2185,
+    "airlines": [
+     "Oman Air"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp9EgoyMDI3LTA1LTA1Ih8KA0ZSQRIKMjAyNy0wNS0wNRoDTUNUKgJXWTIDMTE4Ih8KA01DVBIKMjAyNy0wNS0wNxoDQ0dLKgJXWTIDODQ5KAJqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNDR0saOxIKMjAyNy0wNi0wNCgCagcIARIDRFBTcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAED&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C3",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Garuda Indonesia",
+      "flight_number": "GA 415",
+      "from": "DPS",
+      "dep": "2027-06-04 20:40",
+      "to": "CGK",
+      "arr": "2027-06-04 21:40",
+      "duration_min": 120,
+      "overnight": false
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 359",
+      "from": "CGK",
+      "dep": "2027-06-05 00:45",
+      "to": "DXB",
+      "arr": "2027-06-05 05:30",
+      "duration_min": 465,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 49",
+      "from": "DXB",
+      "dep": "2027-06-05 08:50",
+      "to": "MUC",
+      "arr": "2027-06-05 13:15",
+      "duration_min": 385,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CGK",
+      "duration_min": 185,
+      "overnight": false
+     },
+     {
+      "airport": "DXB",
+      "duration_min": 200,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1355,
+    "airlines": [
+     "Emirates",
+     "Garuda Indonesia"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 818.0,
+    "book_with": "Mytrip, Emirates",
+    "option_title": "",
+    "is_separate": false,
+    "direct": false,
+    "baggage": [],
+    "extensions": [],
+    "bag_cost": null,
+    "bag_note": null,
+    "baggage_text": ""
+   },
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1529.0,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)",
+    "+164 € Reisezeit 36 h 25 min",
+    "+26 € Reisezeit 22 h 35 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 818.0,
+   "effective": 858.0,
+   "bag_cost": 0.0,
+   "bag_note": "wahrscheinlich inklusive (Airline-Standard, nicht verifiziert)",
+   "tier": "NORMAL",
+   "good_connection": false,
+   "issues": [
+    "lange Reisezeit (36 h 25 min)",
+    "langer Umstieg MCT (21 h 40 min)"
+   ],
+   "pct_below_baseline": null,
+   "pct_below_ref": null,
+   "reference": null,
+   "baseline": null,
+   "reasons": [],
+   "notify": false,
+   "access_cost": 40.0,
+   "access_notes": [
+    "Ankunft MUC (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Jakarta → Surabaya (Zug/Inlandsflug)",
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": false,
+  "key": "ac76f3396930d717"
  }
 ]
