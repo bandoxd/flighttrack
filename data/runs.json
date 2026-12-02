@@ -3864,5 +3864,63 @@
    "discord"
   ],
   "budget_left": 244
+ },
+ {
+  "ts": "2026-12-02T14:27:32Z",
+  "status": "ok",
+  "searches": 3,
+  "verifications": 2,
+  "errors": [],
+  "notes": [
+   "239 Suchen übrig (SerpApi-Konto), 59 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "TH1",
+    "out": "2027-04-05",
+    "ret": "2027-05-05",
+    "recheck": true,
+    "trip": "TH",
+    "status": "ok",
+    "total": 502.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Oman Air"
+    ]
+   },
+   {
+    "variant": "D1",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 672.0,
+    "tier": "EXTREM GUT",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "PH2",
+    "out": "2027-04-15",
+    "ret": "2027-05-15",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 767.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Qatar Airways"
+    ]
+   }
+  ],
+  "notified": [
+   "f671429d45763810"
+  ],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 239
  }
 ]
