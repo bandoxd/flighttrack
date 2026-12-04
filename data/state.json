@@ -1,11 +1,11 @@
 {
  "cursor": {
-  "trip_pattern": 5,
+  "trip_pattern": 7,
   "trips": {
    "ID": {
-    "pattern": 2,
+    "pattern": 3,
     "variant": {
-     "V1": 7,
+     "V1": 8,
      "V2": 3,
      "V3": 4,
      "V4": 5
@@ -41,9 +41,9 @@
     }
    },
    "PH": {
-    "pattern": 0,
+    "pattern": 1,
     "variant": {
-     "PH1": 0,
+     "PH1": 1,
      "PH2": 2,
      "PH3": 1
     }
@@ -186,8 +186,8 @@
  "usage": {
   "2026-10": 26,
   "2026-11": 230,
-  "2026-12": 18
+  "2026-12": 21
  },
  "fail_streak": 0,
- "last_run": "2026-12-04T14:01:26Z"
+ "last_run": "2026-12-04T23:55:59Z"
 }
