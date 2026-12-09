@@ -3537,5 +3537,294 @@
   "channels": [
    "discord"
   ]
+ },
+ {
+  "ts": "2026-12-09T18:59:14Z",
+  "variant": "D1",
+  "out": "2027-04-15",
+  "ret": "2027-05-15",
+  "offer": {
+   "price": 722.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8022",
+      "from": "FRA",
+      "dep": "2027-04-15 14:05",
+      "to": "SHE",
+      "arr": "2027-04-16 06:10",
+      "duration_min": 605,
+      "overnight": true
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8022",
+      "from": "SHE",
+      "dep": "2027-04-16 08:10",
+      "to": "CAN",
+      "arr": "2027-04-16 12:30",
+      "duration_min": 260,
+      "overnight": false
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8335",
+      "from": "CAN",
+      "dep": "2027-04-16 15:10",
+      "to": "BKI",
+      "arr": "2027-04-16 18:20",
+      "duration_min": 190,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "SHE",
+      "duration_min": 120,
+      "overnight": false
+     },
+     {
+      "airport": "CAN",
+      "duration_min": 160,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1335,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhqhARIKMjAyNy0wNC0xNSIgCgNGUkESCjIwMjctMDQtMTUaA1NIRSoCQ1oyBDgwMjIiIAoDU0hFEgoyMDI3LTA0LTE2GgNDQU4qAkNaMgQ4MDIyIiAKA0NBThIKMjAyNy0wNC0xNhoDQktJKgJDWjIEODMzNSgCagcIARIDRlJBagcIARIDRFVTagcIARIDTVVDagcIARIDQkVScgcIARIDQktJGjsSCjIwMjctMDUtMTUoAmoHCAESA0JLSXIHCAESA0ZSQXIHCAESA0RVU3IHCAESA01VQ3IHCAESA0JFUkABSAFwAZgBAQ&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "D1",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8336",
+      "from": "BKI",
+      "dep": "2027-05-15 19:20",
+      "to": "CAN",
+      "arr": "2027-05-15 22:45",
+      "duration_min": 205,
+      "overnight": false
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 331",
+      "from": "CAN",
+      "dep": "2027-05-16 00:50",
+      "to": "FRA",
+      "arr": "2027-05-16 06:50",
+      "duration_min": 720,
+      "overnight": true
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CAN",
+      "duration_min": 125,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1050,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 722.0,
+    "book_with": "China Southern",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [
+     "1 free carry-on",
+     "1st checked bag free"
+    ],
+    "extensions": [],
+    "bag_cost": 0.0,
+    "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+    "baggage_text": "1 free carry-on | 1st checked bag free"
+   },
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1032.5,
+   "score_parts": [
+    "+248 € Inland/Fähren (Mitte)",
+    "+22 € Reisezeit 22 h 15 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 722.0,
+   "effective": 722.0,
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "tier": "EXTREM GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 33.1,
+   "pct_below_ref": 33.1,
+   "reference": 1080.0,
+   "baseline": 1080.0,
+   "reasons": [
+    "33 % unter beobachtetes Niveau (Median 1080 €)"
+   ],
+   "notify": true,
+   "access_cost": 0.0,
+   "access_notes": [],
+   "separate_tickets": false,
+   "ground_min": 133,
+   "ground_max": 363,
+   "ground_open": [],
+   "trip": "D"
+  },
+  "notified": true,
+  "key": "570cd8b965b589a6",
+  "channels": [
+   "discord"
+  ]
+ },
+ {
+  "ts": "2026-12-09T18:59:14Z",
+  "variant": "C3",
+  "out": "2027-05-15",
+  "ret": "2027-06-14",
+  "offer": {
+   "price": 802.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Oman Air",
+      "flight_number": "WY 118",
+      "from": "FRA",
+      "dep": "2027-05-15 19:45",
+      "to": "MCT",
+      "arr": "2027-05-16 04:20",
+      "duration_min": 395,
+      "overnight": true
+     },
+     {
+      "airline": "Oman Air",
+      "flight_number": "WY 849",
+      "from": "MCT",
+      "dep": "2027-05-17 01:45",
+      "to": "CGK",
+      "arr": "2027-05-17 12:55",
+      "duration_min": 490,
+      "overnight": true
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "MCT",
+      "duration_min": 1285,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 2170,
+    "airlines": [
+     "Oman Air"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp9EgoyMDI3LTA1LTE1Ih8KA0ZSQRIKMjAyNy0wNS0xNRoDTUNUKgJXWTIDMTE4Ih8KA01DVBIKMjAyNy0wNS0xNxoDQ0dLKgJXWTIDODQ5KAJqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNDR0saOxIKMjAyNy0wNi0xNCgCagcIARIDRFBTcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAED&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C3",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Etihad",
+      "flight_number": "EY 479",
+      "from": "DPS",
+      "dep": "2027-06-14 01:30",
+      "to": "AUH",
+      "arr": "2027-06-14 06:25",
+      "duration_min": 535,
+      "overnight": true
+     },
+     {
+      "airline": "Etihad",
+      "flight_number": "EY 127",
+      "from": "AUH",
+      "dep": "2027-06-14 14:20",
+      "to": "MUC",
+      "arr": "2027-06-14 18:40",
+      "duration_min": 380,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "AUH",
+      "duration_min": 475,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1390,
+    "airlines": [
+     "Etihad"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "separate_tickets": false,
+    "found": false
+   },
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1476.33,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)",
+    "+162 € Reisezeit 36 h 10 min",
+    "+32 € Reisezeit 23 h 10 min"
+   ],
+   "total": 802.0,
+   "effective": 842.0,
+   "bag_cost": 0.0,
+   "bag_note": "wahrscheinlich inklusive (Airline-Standard, nicht verifiziert)",
+   "tier": "GUT",
+   "good_connection": false,
+   "issues": [
+    "lange Reisezeit (36 h 10 min)",
+    "langer Umstieg MCT (21 h 25 min)"
+   ],
+   "pct_below_baseline": null,
+   "pct_below_ref": null,
+   "reference": null,
+   "baseline": null,
+   "reasons": [],
+   "notify": false,
+   "access_cost": 40.0,
+   "access_notes": [
+    "Ankunft MUC (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Jakarta → Surabaya (Zug/Inlandsflug)",
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": false,
+  "key": "e6288a2a8248e9c5"
  }
 ]
