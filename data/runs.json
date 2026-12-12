@@ -4662,5 +4662,74 @@
    "discord"
   ],
   "budget_left": 189
+ },
+ {
+  "ts": "2026-12-12T20:46:19Z",
+  "status": "ok",
+  "searches": 4,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "185 Suchen übrig (SerpApi-Konto), 39 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "TH1",
+    "out": "2027-04-05",
+    "ret": "2027-05-05",
+    "recheck": true,
+    "trip": "TH",
+    "status": "ok",
+    "total": 550.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Oman Air"
+    ]
+   },
+   {
+    "variant": "V2",
+    "out": "2027-06-15",
+    "ret": "2027-07-18",
+    "recheck": false,
+    "trip": "ID",
+    "status": "ok",
+    "total": 928.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "PH1",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 4549.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "LF2",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 921.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 185
  }
 ]
