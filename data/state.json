@@ -1,6 +1,6 @@
 {
  "cursor": {
-  "trip_pattern": 10,
+  "trip_pattern": 13,
   "trips": {
    "ID": {
     "pattern": 1,
@@ -12,9 +12,9 @@
     }
    },
    "C": {
-    "pattern": 5,
+    "pattern": 0,
     "variant": {
-     "C1": 2,
+     "C1": 0,
      "C3": 2,
      "C2": 0
     }
@@ -26,9 +26,9 @@
     }
    },
    "VN": {
-    "pattern": 4,
+    "pattern": 5,
     "variant": {
-     "VN1": 0,
+     "VN1": 1,
      "VN2": 0,
      "VN3": 0
     }
@@ -57,9 +57,9 @@
     }
    },
    "D": {
-    "pattern": 2,
+    "pattern": 3,
     "variant": {
-     "D1": 1,
+     "D1": 2,
      "D2": 2
     }
    }
@@ -194,8 +194,8 @@
  "usage": {
   "2026-10": 26,
   "2026-11": 230,
-  "2026-12": 63
+  "2026-12": 67
  },
  "fail_streak": 0,
- "last_run": "2026-12-12T20:46:19Z"
+ "last_run": "2026-12-13T19:57:41Z"
 }
