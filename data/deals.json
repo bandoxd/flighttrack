@@ -3826,5 +3826,305 @@
   },
   "notified": false,
   "key": "e6288a2a8248e9c5"
+ },
+ {
+  "ts": "2026-12-16T01:14:17Z",
+  "variant": "D1",
+  "out": "2027-06-15",
+  "ret": "2027-07-15",
+  "offer": {
+   "price": 554.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 332",
+      "from": "FRA",
+      "dep": "2027-06-15 14:05",
+      "to": "CAN",
+      "arr": "2027-06-16 07:30",
+      "duration_min": 685,
+      "overnight": true
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8335",
+      "from": "CAN",
+      "dep": "2027-06-16 15:10",
+      "to": "BKI",
+      "arr": "2027-06-16 18:20",
+      "duration_min": 190,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CAN",
+      "duration_min": 460,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1335,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp-EgoyMDI3LTA2LTE1Ih8KA0ZSQRIKMjAyNy0wNi0xNRoDQ0FOKgJDWjIDMzMyIiAKA0NBThIKMjAyNy0wNi0xNhoDQktJKgJDWjIEODMzNSgCagcIARIDRlJBagcIARIDRFVTagcIARIDTVVDagcIARIDQkVScgcIARIDQktJGjsSCjIwMjctMDctMTUoAmoHCAESA0JLSXIHCAESA0ZSQXIHCAESA0RVU3IHCAESA01VQ3IHCAESA0JFUkABSAFwAZgBAQ&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "D1",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8336",
+      "from": "BKI",
+      "dep": "2027-07-15 19:20",
+      "to": "CAN",
+      "arr": "2027-07-15 22:45",
+      "duration_min": 205,
+      "overnight": false
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 6041",
+      "from": "CAN",
+      "dep": "2027-07-16 08:10",
+      "to": "URC",
+      "arr": "2027-07-16 13:10",
+      "duration_min": 300,
+      "overnight": false
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 6041",
+      "from": "URC",
+      "dep": "2027-07-16 15:15",
+      "to": "FRA",
+      "arr": "2027-07-16 17:20",
+      "duration_min": 485,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CAN",
+      "duration_min": 565,
+      "overnight": false
+     },
+     {
+      "airport": "URC",
+      "duration_min": 125,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1680,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 554.0,
+    "book_with": "China Southern",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [
+     "1 free carry-on",
+     "1st checked bag free"
+    ],
+    "extensions": [],
+    "bag_cost": 0.0,
+    "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+    "baggage_text": "1 free carry-on | 1st checked bag free"
+   },
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 944.5,
+   "score_parts": [
+    "+248 € Inland/Fähren (Mitte)",
+    "+22 € Reisezeit 22 h 15 min",
+    "+80 € Reisezeit 28 h 00 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 554.0,
+   "effective": 554.0,
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "tier": "EXTREM GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 40.9,
+   "pct_below_ref": 40.9,
+   "reference": 937.0,
+   "baseline": 937.0,
+   "reasons": [
+    "41 % unter beobachtetes Niveau (Median 937 €)"
+   ],
+   "notify": true,
+   "access_cost": 0.0,
+   "access_notes": [],
+   "separate_tickets": false,
+   "ground_min": 133,
+   "ground_max": 363,
+   "ground_open": [],
+   "trip": "D"
+  },
+  "notified": false,
+  "key": "f671429d45763810",
+  "duplicate": true
+ },
+ {
+  "ts": "2026-12-16T01:14:17Z",
+  "variant": "C2",
+  "out": "2027-05-05",
+  "ret": "2027-06-04",
+  "offer": {
+   "price": 840.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 48",
+      "from": "FRA",
+      "dep": "2027-05-05 22:20",
+      "to": "DXB",
+      "arr": "2027-05-06 06:40",
+      "duration_min": 380,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 398",
+      "from": "DXB",
+      "dep": "2027-05-06 09:10",
+      "to": "DPS",
+      "arr": "2027-05-06 22:25",
+      "duration_min": 555,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 150,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1085,
+    "airlines": [
+     "Emirates"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp8EgoyMDI3LTA1LTA1Ih4KA0ZSQRIKMjAyNy0wNS0wNRoDRFhCKgJFSzICNDgiHwoDRFhCEgoyMDI3LTA1LTA2GgNEUFMqAkVLMgMzOTgoAmoHCAESA0ZSQWoHCAESA0RVU2oHCAESA01VQ2oHCAESA0JFUnIHCAESA0RQUxo7EgoyMDI3LTA2LTA0KAJqBwgBEgNEUFNyBwgBEgNGUkFyBwgBEgNEVVNyBwgBEgNNVUNyBwgBEgNCRVJAAUgBcAGYAQE&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C2",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 399",
+      "from": "DPS",
+      "dep": "2027-06-04 00:35",
+      "to": "DXB",
+      "arr": "2027-06-04 05:35",
+      "duration_min": 540,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 45",
+      "from": "DXB",
+      "dep": "2027-06-04 08:25",
+      "to": "FRA",
+      "arr": "2027-06-04 13:15",
+      "duration_min": 410,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 170,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1120,
+    "airlines": [
+     "Emirates"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 840.0,
+    "book_with": "Emirates",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [
+     "1 free carry-on",
+     "2 free checked bags"
+    ],
+    "extensions": [],
+    "bag_cost": 0.0,
+    "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+    "baggage_text": "1 free carry-on | 2 free checked bags"
+   },
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1281.0,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)"
+   ],
+   "total": 840.0,
+   "effective": 840.0,
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "tier": "GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": null,
+   "pct_below_ref": null,
+   "reference": null,
+   "baseline": null,
+   "reasons": [
+    "750–850 € mit guter Verbindung"
+   ],
+   "notify": true,
+   "access_cost": 0.0,
+   "access_notes": [],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Bali → Surabaya (Inlandsflug/Zug, für Start auf Java)",
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": false,
+  "key": "b3538b4324888568",
+  "duplicate": true
  }
 ]
