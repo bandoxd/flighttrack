@@ -4363,5 +4363,163 @@
   },
   "notified": false,
   "key": "20eb86436ab5f433"
+ },
+ {
+  "ts": "2026-12-17T11:42:32Z",
+  "variant": "PH1",
+  "out": "2027-04-15",
+  "ret": "2027-05-15",
+  "offer": {
+   "price": 5043.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Cathay Pacific",
+      "flight_number": "CX 288",
+      "from": "FRA",
+      "dep": "2027-04-15 13:40",
+      "to": "HKG",
+      "arr": "2027-04-16 07:20",
+      "duration_min": 700,
+      "overnight": true
+     },
+     {
+      "airline": "Cathay Pacific",
+      "flight_number": "CX 925",
+      "from": "HKG",
+      "dep": "2027-04-16 15:20",
+      "to": "CEB",
+      "arr": "2027-04-16 18:10",
+      "duration_min": 170,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "HKG",
+      "duration_min": 480,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1350,
+    "airlines": [
+     "Cathay Pacific"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp9EgoyMDI3LTA0LTE1Ih8KA0ZSQRIKMjAyNy0wNC0xNRoDSEtHKgJDWDIDMjg4Ih8KA0hLRxIKMjAyNy0wNC0xNhoDQ0VCKgJDWDIDOTI1KAJqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNDRUIaOxIKMjAyNy0wNS0xNSgCagcIARIDREdUcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAED&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "PH1",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Philippine Airlines",
+      "flight_number": "PR 2544",
+      "from": "DGT",
+      "dep": "2027-05-15 13:20",
+      "to": "MNL",
+      "arr": "2027-05-15 14:40",
+      "duration_min": 80,
+      "overnight": false
+     },
+     {
+      "airline": "Philippine Airlines",
+      "flight_number": "PR 310",
+      "from": "MNL",
+      "dep": "2027-05-15 19:00",
+      "to": "HKG",
+      "arr": "2027-05-15 21:25",
+      "duration_min": 145,
+      "overnight": false
+     },
+     {
+      "airline": "Lufthansa",
+      "flight_number": "LH 797",
+      "from": "HKG",
+      "dep": "2027-05-15 23:25",
+      "to": "FRA",
+      "arr": "2027-05-16 06:10",
+      "duration_min": 765,
+      "overnight": true
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "MNL",
+      "duration_min": 260,
+      "overnight": false
+     },
+     {
+      "airport": "HKG",
+      "duration_min": 120,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1370,
+    "airlines": [
+     "Lufthansa",
+     "Philippine Airlines"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 5043.0,
+    "book_with": "Cathay Pacific",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [
+     "1 free carry-on",
+     "1st checked bag free"
+    ],
+    "extensions": [],
+    "bag_cost": 0.0,
+    "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+    "baggage_text": "1 free carry-on | 1st checked bag free"
+   },
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 5156.33,
+   "score_parts": [
+    "+20 € Inland/Fähren (Mitte)",
+    "+25 € Reisezeit 22 h 30 min",
+    "+28 € Reisezeit 22 h 50 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 5043.0,
+   "effective": 5043.0,
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "tier": "ZU TEUER",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": -11.5,
+   "pct_below_ref": -11.5,
+   "reference": 4523.0,
+   "baseline": 4523.0,
+   "reasons": [],
+   "notify": false,
+   "access_cost": 0.0,
+   "access_notes": [],
+   "separate_tickets": false,
+   "ground_min": 12,
+   "ground_max": 28,
+   "ground_open": [
+    "Flughafen Cebu → Moalboal (Bus/Taxi)",
+    "Apo Island Tagesausflüge"
+   ],
+   "trip": "PH"
+  },
+  "notified": false,
+  "key": "8beebe8b1de61c4c"
  }
 ]
