@@ -5322,5 +5322,79 @@
    "discord"
   ],
   "budget_left": 136
+ },
+ {
+  "ts": "2026-12-19T10:48:09Z",
+  "status": "ok",
+  "searches": 4,
+  "verifications": 4,
+  "errors": [],
+  "notes": [
+   "132 Suchen übrig (SerpApi-Konto), 26 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "PH1",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 1133.0,
+    "tier": "EXTREM GUT",
+    "airlines": [
+     "Condor",
+     "Etihad",
+     "Philippine Airlines"
+    ]
+   },
+   {
+    "variant": "C2",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 771.0,
+    "tier": "GUT",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "D1",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 675.0,
+    "tier": "GUT",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "LF3",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 1231.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Etihad",
+     "Garuda Indonesia"
+    ]
+   }
+  ],
+  "notified": [
+   "010c80e8f488cd9a"
+  ],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 132
  }
 ]
