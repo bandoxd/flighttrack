@@ -55,6 +55,7 @@ weight = 0
 penalty_eur = 30
 
 [thresholds]
+max_total_eur = 880   # harte Grenze: Flüge (Ticket + Gepäck) über 880 € werden nie gemeldet
 extreme = 750      # < 750 € -> EXTREM GUT, sofort melden
 good    = 850      # 750–850 € -> GUT, melden bei guter Verbindung
 normal  = 950      # 850–950 € -> NORMAL, keine Meldung; > 950 ignorieren
@@ -127,6 +128,7 @@ max_stops = 2
 allow_separate_tickets = true
 threshold_mode = "absolute"          # gleiche Grenzen wie die bisherige Indonesien-Suche (750/850/950 €)
 season = "Mai–Juni: Beginn der Trockenzeit auf Java/Bali. Feiertage 2027: Idul Adha 17.5. mit Brückentag 18.5., Waisak-Brückentag 19.5. – Züge/Fähren dann voller."
+season_short = "☀️ Trockenzeit · Feiertage Mitte Mai"
 
 [[trips.routes]]
 id = "C1"
@@ -204,6 +206,7 @@ allow_separate_tickets = true
 threshold_mode = "relative"
 relative_pct = 20
 season = "Nur April–Mai gesucht (ab Juni Regenzeit); Cebu/Mactan, Dumaguete/Apo, Moalboal, Puerto Galera am besten ca. Dez–Mai (Dumaguete v. a. März–Mai), Mai etwas feuchter. Karwoche 21.–28.3.2027 (Ostern 28.3.) und Schulferien April–Mai: Fähren und Inlandsflüge voller. DGT hat nur Inlandsflüge – ab Europa immer über Manila/Cebu."
+season_short = "☀️ Trockenzeit · Karwoche & Ferien voll"
 
 [[trips.routes]]
 id = "PH1"
@@ -274,6 +277,7 @@ allow_separate_tickets = true
 threshold_mode = "relative"
 relative_pct = 20
 season = "Mai–Juni: Trockenzeit in Lombok/Flores, gute Bedingungen für Komodo-Bootstouren. Feiertage 2027: Idul Adha 17.5. (+18.5.), Waisak 20.5. (+19.5.) – Inlandsflüge/Boote dann voller."
+season_short = "☀️ Trockenzeit · Komodo-Saison"
 
 [[trips.routes]]
 id = "LF1"
@@ -342,6 +346,7 @@ allow_separate_tickets = true
 threshold_mode = "relative"
 relative_pct = 20
 season = "Sabah-Trockenzeit ca. März–Sept; Tauchen Semporna/Sipadan Hauptsaison ab April. Sipadan nur mit begrenzten Tages-Permits über Resorts/Tauchschulen."
+season_short = "☀️ Trockenzeit · Tauchsaison"
 
 [[trips.routes]]
 id = "D1"
@@ -424,6 +429,7 @@ allow_separate_tickets = true
 threshold_mode = "relative"
 relative_pct = 20
 season = "April–Juli: Zentralküste (Da Nang/Son Tra, Hoi An, Nha Trang) trocken und warm, gute Tauchsicht; Saigon ab Juni Regenzeit (darum Route Hanoi→Saigon nur April–Mai). 30.4./1.5. Feiertage – Züge/Flüge voll."
+season_short = "☀️ trocken & warm (Küste)"
 
 [[trips.routes]]
 id = "VN1"
@@ -493,6 +499,7 @@ allow_separate_tickets = true
 threshold_mode = "relative"
 relative_pct = 20
 season = "Nur April gesucht: Koh Kood/Koh Chang und Krabi ab Mai Regen, Pattaya/Hua Hin ab Juni Schauer. Songkran 13.–15. April: Verkehr voll, Preise höher. Achtung: Khao Sok liegt im Süden, Koh Kood/Chang im Osten – lange Überlandfahrt (ca. 1 Tag) oder Inlandsflug nötig."
+season_short = "⛅ nur April · Songkran 13.–15.4."
 
 [[trips.routes]]
 id = "TH1"

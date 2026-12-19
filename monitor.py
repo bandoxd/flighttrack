@@ -566,6 +566,11 @@ def evaluate(cfg: dict, offer: dict, vid: str, base: float | None) -> dict:
     notify = bool(reasons) and (not separate or allow_sep)
     if separate and reasons and not allow_sep:
         issues.append("nicht gemeldet: Self-Transfer/getrennte Tickets")
+    cap = th.get("max_total_eur")
+    if cap and total > float(cap):  # harte Preisgrenze, gilt für alle Reisen
+        tier, notify = "ZU TEUER", False
+        reasons = []
+        issues.append(f"über der Grenze von {float(cap):.0f} € – keine Meldung")
     g = ground_for(cfg, vid)
     score, score_parts = rank_score(cfg, offer, eff, g)
     return {"score": score, "score_parts": score_parts, "total": round(total, 2), "effective": round(eff, 2), "bag_cost": bag_cost, "bag_note": bag_note,
@@ -781,8 +786,8 @@ def format_deal(cfg: dict, d: dict) -> str:
         lines.append("⚠️ " + escape("; ".join(e["issues"])))
     for n in o.get("verify_notes") or []:
         lines.append("ℹ️ " + escape(n))
-    if tr.get("season"):
-        lines.append("🌦️ " + escape(tr["season"]))
+    if season_tag(tr):
+        lines.append(escape(season_tag(tr)))
     for ln in airbnb_lines(cfg, d)[0]:
         lines.append(escape(re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"\1 (\2)", ln).replace("**", "")))
     b = o.get("booking") or {}
@@ -854,52 +859,49 @@ def md_leg(leg: dict | None) -> str:
     return "\n".join(lines)[:1024]
 
 
+def season_tag(tr: dict) -> str:
+    """Kurzer Saison-Hinweis (z. B. '☀️ Trockenzeit') statt des langen Saison-Texts."""
+    return tr.get("season_short") or ""
+
+
 def discord_embed(cfg: dict, d: dict) -> dict:
     e, o = d["eval"], d["offer"]
     v, tr = variant_by_id(cfg, d["variant"]), trip_of(cfg, d["variant"])
     days = (dt.date.fromisoformat(d["ret"]) - dt.date.fromisoformat(d["out"])).days
     icon = {"EXTREM GUT": "🔥", "GUT": "✅"}.get(e["tier"], "📉")
-    desc = [f"**{v['name']}**", f"📅 **{d['out']} → {d['ret']}** ({days} Tage)",
-            f"✈️ {', '.join(o['leg']['airlines'])}", f"💡 {'; '.join(e['reasons'])}"]
+    fmt = lambda s: f"{s[8:10]}.{s[5:7]}."
+    st = season_tag(tr)
+    desc = [f"**{v['name']}**",
+            f"📅 **{fmt(d['out'])} → {fmt(d['ret'])}** ({days} Tage)" + (f" · {st}" if st else ""),
+            f"✈️ {', '.join(o['leg']['airlines'])} · 💡 {'; '.join(e['reasons'])}"]
     b = o.get("booking") or {}
     if b.get("book_with"):
-        desc.append(f"🏷️ Buchbar bei {b['book_with']}" + (" (direkt bei der Airline)" if b.get("direct") else "")
-                    + (f" – {b['option_title']}" if b.get("option_title") else ""))
+        desc.append(f"🏷️ Buchbar bei {b['book_with']}" + (" (direkt bei der Airline)" if b.get("direct") else ""))
     if b.get("cheapest_other"):
-        desc.append(f"ℹ️ Günstigster Vermittler: {b['cheapest_other']['book_with']} {b['cheapest_other']['price']:.0f} €"
-                    f" (Airline-Direktbuchung bevorzugt)")
-    desc.append(f"🏁 Rang-Wert {e.get('score', 0):.0f} € (Gesamtkosten + Zeit/Umstiege)")
-    extra = []
-    if v.get("penalty_eur"):
-        extra.append(f"{v['penalty_eur']} € Varianten-Aufschlag")
-    if e.get("access_cost"):
-        extra.append(f"{e['access_cost']:.0f} € Anreise ({', '.join(e.get('access_notes', []))})")
-    fields = [
-        {"name": "🛫 Hinflug", "value": md_leg(o["leg"]), "inline": False},
-        {"name": "🛬 Rückflug", "value": md_leg(o.get("return_leg")), "inline": False},
-        {"name": "💶 Flugpreis", "value": f"Ticket {o['price']:.0f} € + Gepäck {e['bag_cost']:.0f} € = **{e['total']:.0f} €**"
-                                          + (f"\n(Bewertung inkl. {' + '.join(extra)})" if extra else ""),
-         "inline": True},
-        {"name": "🧳 Gepäck", "value": e["bag_note"][:1024], "inline": True},
-    ]
-    gl = ground_lines(cfg, d)
-    if gl:
-        g = ground_for(cfg, d["variant"])
-        detail = "\n".join(f"• {x['name']}: " + (f"{x['min']:.0f}–{x['max']:.0f} €" if x.get("min") is not None else "offen")
-                           for x in g["items"])
-        fields.append({"name": "🚤 Inland, Fähren & Transfers (Richtwerte)", "value": (detail + "\n" + gl[-1])[:1024],
-                       "inline": False})
+        desc.append(f"ℹ️ Vermittler ab {b['cheapest_other']['price']:.0f} € ({b['cheapest_other']['book_with']})")
+    ab, pkg = airbnb_lines(cfg, d)
+    if pkg:
+        desc.append(f"🧮 **Paket: Flug {e['total']:.0f} € + Airbnb {pkg['stay']['total']:.0f} € "
+                    f"+ Transfer ~{pkg['transfer']:.0f} € = {pkg['total']:.0f} €**")
+    bag = e["bag_note"]
+    bag = "inklusive" if "inkl" in bag.lower() and len(bag) > 40 else bag
+    fields = [{"name": "💶 Flug", "value": f"**{e['total']:.0f} €**" + (f"\n(Ticket {o['price']:.0f} + Gepäck {e['bag_cost']:.0f})" if e["bag_cost"] else ""), "inline": True},
+              {"name": "🧳 Gepäck", "value": bag[:200], "inline": True}]
+    g = ground_for(cfg, d["variant"])
+    if g["items"]:
+        acc = e.get("access_cost", 0)
+        fields.append({"name": "🚤 Vor Ort", "value": f"≈ {g['min']:.0f}–{g['max']:.0f} €" + (" + offen" if g["open"] else ""), "inline": True})
+        fields.append({"name": "🧮 Alles zusammen", "value": f"≈ {e['total'] + g['min'] + acc:.0f}–{e['total'] + g['max'] + acc:.0f} €"
+                       + (f" (inkl. {acc:.0f} € Anreise)" if acc else ""), "inline": True})
+    elif e.get("access_cost"):
+        fields.append({"name": "🚆 Anreise", "value": f"{e['access_cost']:.0f} € ({', '.join(e.get('access_notes', []))})"[:200], "inline": True})
+    fields += [{"name": "🛫 Hinflug", "value": md_leg(o["leg"]), "inline": False},
+               {"name": "🛬 Rückflug", "value": md_leg(o.get("return_leg")), "inline": False}]
     warn = e["issues"] + (o.get("verify_notes") or [])
     if warn:
         fields.append({"name": "⚠️ Hinweise", "value": "\n".join(f"• {w}" for w in warn)[:1024], "inline": False})
-    ab, pkg = airbnb_lines(cfg, d)
     if ab:
-        fields.append({"name": "🏠 Airbnb (deine Merklisten)", "value": "\n".join(ab)[:1024], "inline": False})
-    if pkg:
-        desc.insert(1, f"🧮 **Paket: Flug {e['total']:.0f} € + Airbnb {pkg['stay']['total']:.0f} € "
-                       f"+ Transfer ~{pkg['transfer']:.0f} € = {pkg['total']:.0f} €**")
-    if tr.get("season"):
-        fields.append({"name": "🌦️ Saison", "value": tr["season"][:1024], "inline": False})
+        fields.append({"name": "🏠 Airbnb", "value": "\n".join(ab)[:1024], "inline": False})
     links = []
     if o.get("google_flights_url"):
         links.append(f"[Google Flights öffnen]({o['google_flights_url']})")
@@ -910,7 +912,7 @@ def discord_embed(cfg: dict, d: dict) -> dict:
     emb = {"title": f"{icon} {tr['emoji']} {tr['name']} – {e['tier']}: {e['total']:.0f} €"[:256],
            "description": "\n".join(desc)[:4000],
            "color": TIER_COLOR.get(e["tier"], 0x77766F), "fields": fields[:25],
-           "footer": {"text": "Preise ändern sich laufend – vor Buchung prüfen. Es wird nie automatisch gebucht."},
+           "footer": {"text": f"Rang-Wert {e.get('score', 0):.0f} € · Preise ändern sich laufend – vor Buchung prüfen. Es wird nie automatisch gebucht."},
            "timestamp": d["ts"].replace("Z", "+00:00")}
     if o.get("google_flights_url"):
         emb["url"] = o["google_flights_url"]
@@ -1384,6 +1386,17 @@ def main(argv: list[str]) -> int:
             print("Kein Kanal konfiguriert (DISCORD_WEBHOOK_URL bzw. DISCORD_BOT_TOKEN+DISCORD_CHANNEL_ID, Telegram oder SMTP).")
             return 1
         sent, errs = notify("Flug-Monitor Test", "✅ <b>Testnachricht</b>\nDer Flight Deal Monitor kann dich erreichen. Echte Deals kommen nur, wenn ein Angebot deine Kriterien erfüllt.")
+        # Vorschau des Meldungs-Layouts mit dem letzten gemeldeten Fund unter der Preisgrenze (kein neuer Deal)
+        cap = float(cfg["thresholds"].get("max_total_eur") or 1e9)
+        past = [d for d in read_json("deals.json", []) if isinstance(d, dict) and d.get("eval", {}).get("total", 1e9) <= cap
+                and d.get("eval", {}).get("tier") in ("GUT", "EXTREM GUT")]
+        if past and "discord" in channels():
+            try:
+                emb = discord_embed(cfg, past[-1])
+                emb["title"] = ("[Vorschau – alter Fund vom " + past[-1]["ts"][:10] + "] " + emb["title"])[:256]
+                send_discord("Vorschau", "", [emb])
+            except (KeyError, ValueError, TypeError, SourceError) as ex:
+                errs.append(f"Vorschau: {ex}")
         print("gesendet:", sent, "Fehler:", errs)
         return 0 if sent and not errs else 1
     if cmd == "telegram-chat-id":

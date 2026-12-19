@@ -187,8 +187,10 @@ class TestEvaluate(unittest.TestCase):
         self.assertEqual((e["tier"], e["notify"], e["total"]), ("EXTREM GUT", True, 700))
         e = monitor.evaluate(CFG, self.offer(800), "V1", None)
         self.assertEqual((e["tier"], e["notify"]), ("GUT", True))
-        e = monitor.evaluate(CFG, self.offer(900), "V1", None)
+        e = monitor.evaluate(CFG, self.offer(870), "V1", None)
         self.assertEqual((e["tier"], e["notify"]), ("NORMAL", False))
+        e = monitor.evaluate(CFG, self.offer(900), "V1", None)  # über der harten 880-€-Grenze
+        self.assertEqual((e["tier"], e["notify"]), ("ZU TEUER", False))
         e = monitor.evaluate(CFG, self.offer(990), "V1", None)
         self.assertEqual((e["tier"], e["notify"]), ("ZU TEUER", False))
 
@@ -401,9 +403,9 @@ class TestDiscord(Base):
         emb = p["embeds"][0]
         self.assertIn("EXTREM GUT", emb["title"])
         names = [f["name"] for f in emb["fields"]]
-        for n in ("🛫 Hinflug", "🛬 Rückflug", "💶 Flugpreis", "🧳 Gepäck", "🔗 Links"):
+        for n in ("🛫 Hinflug", "🛬 Rückflug", "💶 Flug", "🧳 Gepäck", "🔗 Links"):
             self.assertIn(n, names)
-        hin = emb["fields"][0]["value"]
+        hin = next(f["value"] for f in emb["fields"] if f["name"] == "🛫 Hinflug")
         self.assertIn("FRA → SUB", hin)
         self.assertIn("2 Flüge", hin)
         self.assertIn("`QR 70`", hin)
@@ -625,8 +627,9 @@ class TestTrips(Base):
         self.assertTrue(any(any(f in t for f in flags) for t in titles), titles)
         embs = [e for p in calls for e in p["embeds"] if any(f in e["title"] for f in flags)]
         all_names = [[f["name"] for f in e["fields"]] for e in embs]
-        self.assertTrue(any("🚤 Inland, Fähren & Transfers (Richtwerte)" in n for n in all_names))
-        self.assertTrue(all("🌦️ Saison" in n for n in all_names))
+        self.assertTrue(any("🚤 Vor Ort" in n and "🧮 Alles zusammen" in n for n in all_names))
+        self.assertTrue(all("🌦️ Saison" not in n for n in all_names))
+        self.assertTrue(all("☀️" in e["description"] or "⛅" in e["description"] for e in embs))
         for p in calls:
             self.assertLessEqual(len(json.dumps(p["embeds"], ensure_ascii=False)), 6000)
         self.assertTrue((monitor.DOCS / "index.html").exists())
