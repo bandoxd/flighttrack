@@ -5194,5 +5194,276 @@
   "channels": [
    "discord"
   ]
+ },
+ {
+  "ts": "2026-12-19T20:16:56Z",
+  "variant": "C1",
+  "out": "2027-05-15",
+  "ret": "2027-06-14",
+  "offer": {
+   "price": 829.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 56",
+      "from": "DUS",
+      "dep": "2027-05-15 15:25",
+      "to": "DXB",
+      "arr": "2027-05-15 23:55",
+      "duration_min": 390,
+      "overnight": false
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 356",
+      "from": "DXB",
+      "dep": "2027-05-16 04:10",
+      "to": "CGK",
+      "arr": "2027-05-16 15:30",
+      "duration_min": 500,
+      "overnight": true
+     },
+     {
+      "airline": "Garuda Indonesia",
+      "flight_number": "GA 324",
+      "from": "CGK",
+      "dep": "2027-05-16 20:10",
+      "to": "SUB",
+      "arr": "2027-05-16 21:50",
+      "duration_min": 100,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 255,
+      "overnight": false
+     },
+     {
+      "airport": "CGK",
+      "duration_min": 280,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1525,
+    "airlines": [
+     "Emirates",
+     "Garuda Indonesia"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhqdARIKMjAyNy0wNS0xNSIeCgNEVVMSCjIwMjctMDUtMTUaA0RYQioCRUsyAjU2Ih8KA0RYQhIKMjAyNy0wNS0xNhoDQ0dLKgJFSzIDMzU2Ih8KA0NHSxIKMjAyNy0wNS0xNhoDU1VCKgJHQTIDMzI0KAJqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNTVUIaOxIKMjAyNy0wNi0xNCgCagcIARIDRFBTcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAED&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C1",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 399",
+      "from": "DPS",
+      "dep": "2027-06-14 00:35",
+      "to": "DXB",
+      "arr": "2027-06-14 05:35",
+      "duration_min": 540,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 49",
+      "from": "DXB",
+      "dep": "2027-06-14 08:50",
+      "to": "MUC",
+      "arr": "2027-06-14 13:15",
+      "duration_min": 385,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 195,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1120,
+    "airlines": [
+     "Emirates"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 829.0,
+    "book_with": "Emirates",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [
+     "1 free carry-on",
+     "2 free checked bags"
+    ],
+    "extensions": [],
+    "bag_cost": 0.0,
+    "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+    "baggage_text": "1 free carry-on | 2 free checked bags"
+   },
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1444.17,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)",
+    "+54 € Reisezeit 25 h 25 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 829.0,
+   "effective": 909.0,
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "tier": "NORMAL",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 47.1,
+   "pct_below_ref": 47.1,
+   "reference": null,
+   "baseline": 1566.0,
+   "reasons": [
+    "47 % unter beobachtetem Niveau (Median 1566 €)"
+   ],
+   "notify": true,
+   "access_cost": 80.0,
+   "access_notes": [
+    "Abflug DUS (+40 € Anreise)",
+    "Ankunft MUC (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": false,
+  "key": "08285691c633c9bc",
+  "duplicate": true
+ },
+ {
+  "ts": "2026-12-19T20:16:56Z",
+  "variant": "PH1",
+  "out": "2027-04-01",
+  "ret": "2027-05-01",
+  "offer": {
+   "price": 1148.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Gulf Air",
+      "flight_number": "GF 16",
+      "from": "FRA",
+      "dep": "2027-04-01 13:05",
+      "to": "BAH",
+      "arr": "2027-04-01 20:00",
+      "duration_min": 355,
+      "overnight": false
+     },
+     {
+      "airline": "Gulf Air",
+      "flight_number": "GF 154",
+      "from": "BAH",
+      "dep": "2027-04-01 20:45",
+      "to": "MNL",
+      "arr": "2027-04-02 11:30",
+      "duration_min": 585,
+      "overnight": true
+     },
+     {
+      "airline": "Philippine Airlines",
+      "flight_number": "PR 1861",
+      "from": "MNL",
+      "dep": "2027-04-02 19:05",
+      "to": "CEB",
+      "arr": "2027-04-02 20:45",
+      "duration_min": 100,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "BAH",
+      "duration_min": 45,
+      "overnight": false
+     },
+     {
+      "airport": "MNL",
+      "duration_min": 455,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1540,
+    "airlines": [
+     "Gulf Air",
+     "Philippine Airlines"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAho7EgoyMDI3LTA0LTAxKAJqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNDRUIaOxIKMjAyNy0wNS0wMSgCagcIARIDREdUcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAED&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "PH1",
+   "verified": false,
+   "verify_notes": [
+    "Rückflug-Optionen nicht abrufbar",
+    "keine Buchungsoptionen verfügbar"
+   ]
+  },
+  "eval": {
+   "score": 1384.67,
+   "score_parts": [
+    "+20 € Inland/Fähren (Mitte)",
+    "+57 € Reisezeit 25 h 40 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 1268.0,
+   "effective": 1268.0,
+   "bag_cost": 120.0,
+   "bag_note": "unbekannt – 120 € Zuschlag angesetzt",
+   "tier": "EXTREM GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 72.0,
+   "pct_below_ref": 72.0,
+   "reference": 4523.0,
+   "baseline": 4523.0,
+   "reasons": [
+    "72 % unter beobachtetes Niveau (Median 4523 €)"
+   ],
+   "notify": true,
+   "access_cost": 0.0,
+   "access_notes": [],
+   "separate_tickets": false,
+   "ground_min": 12,
+   "ground_max": 28,
+   "ground_open": [
+    "Flughafen Cebu → Moalboal (Bus/Taxi)",
+    "Apo Island Tagesausflüge"
+   ],
+   "trip": "PH"
+  },
+  "notified": true,
+  "key": "28300b5e7366f048",
+  "channels": [
+   "discord"
+  ]
  }
 ]
