@@ -5469,5 +5469,76 @@
    "discord"
   ],
   "budget_left": 124
+ },
+ {
+  "ts": "2026-12-20T10:51:53Z",
+  "status": "ok",
+  "searches": 4,
+  "verifications": 2,
+  "errors": [],
+  "notes": [
+   "117 Suchen übrig (SerpApi-Konto), 24 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "PH2",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 840.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "VN2",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "VN",
+    "status": "ok",
+    "total": 680.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Qatar Airways"
+    ]
+   },
+   {
+    "variant": "LF2",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 771.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "C3",
+    "out": "2027-05-05",
+    "ret": "2027-06-04",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 722.0,
+    "tier": "GUT",
+    "airlines": [
+     "Emirates"
+    ]
+   }
+  ],
+  "notified": [
+   "007960f6fd533605"
+  ],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 117
  }
 ]
