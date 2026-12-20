@@ -401,13 +401,14 @@ class TestDiscord(Base):
         self.assertTrue(p["content"].startswith("<@123>"))
         self.assertEqual(p["allowed_mentions"], {"users": ["123"]})
         emb = p["embeds"][0]
-        self.assertIn("EXTREM GUT", emb["title"])
+        self.assertIn("extrem gut", emb["title"])
         names = [f["name"] for f in emb["fields"]]
-        for n in ("🛫 Hinflug", "🛬 Rückflug", "💶 Flug", "🧳 Gepäck", "🔗 Links"):
+        for n in ("💶 Flug", "🧳 Gepäck", "🔗 Links"):
             self.assertIn(n, names)
-        hin = next(f["value"] for f in emb["fields"] if f["name"] == "🛫 Hinflug")
-        self.assertIn("FRA → SUB", hin)
-        self.assertIn("2 Flüge", hin)
+        hin = emb["description"]
+        self.assertIn("🛫 **FRA", hin)
+        self.assertIn("SUB", hin)
+        self.assertIn("1 Stopp", hin)
         self.assertIn("`QR 70`", hin)
         self.assertLessEqual(len(json.dumps(p["embeds"], ensure_ascii=False)), 6000)
         self.assertEqual(emb["url"], "https://www.google.com/travel/flights?test=1")
