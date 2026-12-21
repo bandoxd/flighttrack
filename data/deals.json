@@ -5913,5 +5913,175 @@
   "channels": [
    "discord"
   ]
+ },
+ {
+  "ts": "2026-12-21T23:35:33Z",
+  "variant": "D2",
+  "out": "2027-04-15",
+  "ret": "2027-05-15",
+  "offer": {
+   "price": 1353.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8022",
+      "from": "FRA",
+      "dep": "2027-04-15 14:05",
+      "to": "SHE",
+      "arr": "2027-04-16 06:10",
+      "duration_min": 605,
+      "overnight": true
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8022",
+      "from": "SHE",
+      "dep": "2027-04-16 08:10",
+      "to": "CAN",
+      "arr": "2027-04-16 12:30",
+      "duration_min": 260,
+      "overnight": false
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8335",
+      "from": "CAN",
+      "dep": "2027-04-16 15:10",
+      "to": "BKI",
+      "arr": "2027-04-16 18:20",
+      "duration_min": 190,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "SHE",
+      "duration_min": 120,
+      "overnight": false
+     },
+     {
+      "airport": "CAN",
+      "duration_min": 160,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1335,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhqhARIKMjAyNy0wNC0xNSIgCgNGUkESCjIwMjctMDQtMTUaA1NIRSoCQ1oyBDgwMjIiIAoDU0hFEgoyMDI3LTA0LTE2GgNDQU4qAkNaMgQ4MDIyIiAKA0NBThIKMjAyNy0wNC0xNhoDQktJKgJDWjIEODMzNSgCagcIARIDRlJBagcIARIDRFVTagcIARIDTVVDagcIARIDQkVScgcIARIDQktJGjsSCjIwMjctMDUtMTUoAmoHCAESA1RXVXIHCAESA0ZSQXIHCAESA0RVU3IHCAESA01VQ3IHCAESA0JFUkABSAFwAZgBAw&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "D2",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Malaysia Airlines",
+      "flight_number": "MH 2661",
+      "from": "TWU",
+      "dep": "2027-05-15 11:00",
+      "to": "KUL",
+      "arr": "2027-05-15 13:50",
+      "duration_min": 170,
+      "overnight": false
+     },
+     {
+      "airline": "Etihad",
+      "flight_number": "EY 487",
+      "from": "KUL",
+      "dep": "2027-05-15 21:55",
+      "to": "AUH",
+      "arr": "2027-05-16 00:50",
+      "duration_min": 415,
+      "overnight": false
+     },
+     {
+      "airline": "Etihad",
+      "flight_number": "EY 133",
+      "from": "AUH",
+      "dep": "2027-05-16 02:20",
+      "to": "DUS",
+      "arr": "2027-05-16 07:20",
+      "duration_min": 420,
+      "overnight": true
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "KUL",
+      "duration_min": 485,
+      "overnight": false
+     },
+     {
+      "airport": "AUH",
+      "duration_min": 90,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1580,
+    "airlines": [
+     "Etihad",
+     "Malaysia Airlines"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 1353.0,
+    "book_with": "China Southern, Etihad",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [],
+    "extensions": [],
+    "bag_cost": null,
+    "bag_note": null,
+    "baggage_text": ""
+   },
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1898.83,
+   "score_parts": [
+    "+220 € Inland/Fähren (Mitte)",
+    "+22 € Reisezeit 22 h 15 min",
+    "+40 € 2 Umstiege",
+    "+63 € Reisezeit 26 h 20 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 1473.0,
+   "effective": 1513.0,
+   "bag_cost": 120.0,
+   "bag_note": "unbekannt – 120 € Zuschlag angesetzt",
+   "tier": "ZU TEUER",
+   "good_connection": true,
+   "issues": [
+    "über der Grenze von 880 € – keine Meldung"
+   ],
+   "pct_below_baseline": -13.0,
+   "pct_below_ref": -16.0,
+   "reference": 1304.0,
+   "baseline": 1304.0,
+   "reasons": [],
+   "notify": false,
+   "access_cost": 40.0,
+   "access_notes": [
+    "Ankunft DUS (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 122,
+   "ground_max": 318,
+   "ground_open": [],
+   "trip": "D"
+  },
+  "notified": false,
+  "key": "b6a80b15f4cd044f"
  }
 ]
