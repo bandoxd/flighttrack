@@ -5613,5 +5613,77 @@
    "discord"
   ],
   "budget_left": 111
+ },
+ {
+  "ts": "2026-12-21T13:01:13Z",
+  "status": "ok",
+  "searches": 4,
+  "verifications": 2,
+  "errors": [],
+  "notes": [
+   "105 Suchen übrig (SerpApi-Konto), 21 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "C2",
+    "out": "2027-05-05",
+    "ret": "2027-06-04",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 770.0,
+    "tier": "GUT",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "D1",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 999.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "LF1",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 1431.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Etihad",
+     "Garuda Indonesia"
+    ]
+   },
+   {
+    "variant": "VN3",
+    "out": "2027-06-01",
+    "ret": "2027-07-01",
+    "recheck": false,
+    "trip": "VN",
+    "status": "ok",
+    "total": 864.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "China Southern"
+    ]
+   }
+  ],
+  "notified": [
+   "e205de74b29883c7"
+  ],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 105
  }
 ]

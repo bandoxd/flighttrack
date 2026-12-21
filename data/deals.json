@@ -5768,5 +5768,150 @@
   "channels": [
    "discord"
   ]
+ },
+ {
+  "ts": "2026-12-21T13:01:13Z",
+  "variant": "C2",
+  "out": "2027-05-05",
+  "ret": "2027-06-04",
+  "offer": {
+   "price": 744.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 52",
+      "from": "MUC",
+      "dep": "2027-05-05 22:30",
+      "to": "DXB",
+      "arr": "2027-05-06 06:30",
+      "duration_min": 360,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 398",
+      "from": "DXB",
+      "dep": "2027-05-06 09:10",
+      "to": "DPS",
+      "arr": "2027-05-06 22:25",
+      "duration_min": 555,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 160,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1075,
+    "airlines": [
+     "Emirates"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp8EgoyMDI3LTA1LTA1Ih4KA01VQxIKMjAyNy0wNS0wNRoDRFhCKgJFSzICNTIiHwoDRFhCEgoyMDI3LTA1LTA2GgNEUFMqAkVLMgMzOTgoAmoHCAESA0ZSQWoHCAESA0RVU2oHCAESA01VQ2oHCAESA0JFUnIHCAESA0RQUxo7EgoyMDI3LTA2LTA0KAJqBwgBEgNEUFNyBwgBEgNGUkFyBwgBEgNEVVNyBwgBEgNNVUNyBwgBEgNCRVJAAUgBcAGYAQE&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C2",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 399",
+      "from": "DPS",
+      "dep": "2027-06-04 00:35",
+      "to": "DXB",
+      "arr": "2027-06-04 05:35",
+      "duration_min": 540,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 49",
+      "from": "DXB",
+      "dep": "2027-06-04 08:50",
+      "to": "MUC",
+      "arr": "2027-06-04 13:15",
+      "duration_min": 385,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 195,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1120,
+    "airlines": [
+     "Emirates"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 744.0,
+    "book_with": "Expedia",
+    "option_title": "",
+    "is_separate": false,
+    "direct": false,
+    "baggage": [
+     "1 free carry-on"
+    ],
+    "extensions": [],
+    "bag_cost": null,
+    "bag_note": null,
+    "baggage_text": "1 free carry-on"
+   },
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1265.0,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)"
+   ],
+   "total": 744.0,
+   "effective": 824.0,
+   "bag_cost": 0.0,
+   "bag_note": "wahrscheinlich inklusive (Airline-Standard, nicht verifiziert)",
+   "tier": "GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": null,
+   "pct_below_ref": null,
+   "reference": null,
+   "baseline": null,
+   "reasons": [
+    "750–850 € mit guter Verbindung"
+   ],
+   "notify": true,
+   "access_cost": 80.0,
+   "access_notes": [
+    "Abflug MUC (+40 € Anreise)",
+    "Ankunft MUC (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Bali → Surabaya (Inlandsflug/Zug, für Start auf Java)",
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": true,
+  "key": "e205de74b29883c7",
+  "channels": [
+   "discord"
+  ]
  }
 ]
