@@ -5754,5 +5754,71 @@
    "discord"
   ],
   "budget_left": 99
+ },
+ {
+  "ts": "2026-12-22T12:43:18Z",
+  "status": "ok",
+  "searches": 4,
+  "verifications": 2,
+  "errors": [],
+  "notes": [
+   "93 Suchen übrig (SerpApi-Konto), 19 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "PH1",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 1096.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "LF1",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "LF",
+    "status": "no_results",
+    "message": "Keine Flüge gefunden"
+   },
+   {
+    "variant": "V1",
+    "out": "2027-06-01",
+    "ret": "2027-06-28",
+    "recheck": false,
+    "trip": "ID",
+    "status": "ok",
+    "total": 1025.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "C1",
+    "out": "2027-05-05",
+    "ret": "2027-06-04",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 779.0,
+    "tier": "GUT",
+    "airlines": [
+     "Emirates",
+     "Garuda Indonesia"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 93
  }
 ]

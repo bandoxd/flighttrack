@@ -6083,5 +6083,168 @@
   },
   "notified": false,
   "key": "b6a80b15f4cd044f"
+ },
+ {
+  "ts": "2026-12-22T12:43:18Z",
+  "variant": "C1",
+  "out": "2027-05-05",
+  "ret": "2027-06-04",
+  "offer": {
+   "price": 804.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 56",
+      "from": "DUS",
+      "dep": "2027-05-05 15:25",
+      "to": "DXB",
+      "arr": "2027-05-05 23:55",
+      "duration_min": 390,
+      "overnight": false
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 356",
+      "from": "DXB",
+      "dep": "2027-05-06 04:10",
+      "to": "CGK",
+      "arr": "2027-05-06 15:30",
+      "duration_min": 500,
+      "overnight": true
+     },
+     {
+      "airline": "Garuda Indonesia",
+      "flight_number": "GA 324",
+      "from": "CGK",
+      "dep": "2027-05-06 20:10",
+      "to": "SUB",
+      "arr": "2027-05-06 21:50",
+      "duration_min": 100,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 255,
+      "overnight": false
+     },
+     {
+      "airport": "CGK",
+      "duration_min": 280,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1525,
+    "airlines": [
+     "Emirates",
+     "Garuda Indonesia"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhqdARIKMjAyNy0wNS0wNSIeCgNEVVMSCjIwMjctMDUtMDUaA0RYQioCRUsyAjU2Ih8KA0RYQhIKMjAyNy0wNS0wNhoDQ0dLKgJFSzIDMzU2Ih8KA0NHSxIKMjAyNy0wNS0wNhoDU1VCKgJHQTIDMzI0KAJqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNTVUIaOxIKMjAyNy0wNi0wNCgCagcIARIDRFBTcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAED&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C1",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 399",
+      "from": "DPS",
+      "dep": "2027-06-04 00:35",
+      "to": "DXB",
+      "arr": "2027-06-04 05:35",
+      "duration_min": 540,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 49",
+      "from": "DXB",
+      "dep": "2027-06-04 08:50",
+      "to": "MUC",
+      "arr": "2027-06-04 13:15",
+      "duration_min": 385,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DXB",
+      "duration_min": 195,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1120,
+    "airlines": [
+     "Emirates"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 804.0,
+    "book_with": "Emirates",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [
+     "1 free carry-on",
+     "2 free checked bags"
+    ],
+    "extensions": [],
+    "bag_cost": 0.0,
+    "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+    "baggage_text": "1 free carry-on | 2 free checked bags"
+   },
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1419.17,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)",
+    "+54 € Reisezeit 25 h 25 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 804.0,
+   "effective": 884.0,
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "tier": "NORMAL",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 56.9,
+   "pct_below_ref": 56.9,
+   "reference": null,
+   "baseline": 1866.5,
+   "reasons": [
+    "57 % unter beobachtetem Niveau (Median 1866 €)"
+   ],
+   "notify": true,
+   "access_cost": 80.0,
+   "access_notes": [
+    "Abflug DUS (+40 € Anreise)",
+    "Ankunft MUC (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": false,
+  "key": "332f00a81f81d69c",
+  "duplicate": true
  }
 ]
