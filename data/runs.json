@@ -6032,5 +6032,71 @@
    "discord"
   ],
   "budget_left": 77
+ },
+ {
+  "ts": "2026-12-24T12:30:03Z",
+  "status": "ok",
+  "searches": 4,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "71 Suchen übrig (SerpApi-Konto), 15 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "D2",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 1086.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Etihad",
+     "Malaysia Airlines"
+    ]
+   },
+   {
+    "variant": "PH3",
+    "out": "2027-04-15",
+    "ret": "2027-05-15",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 794.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "VN3",
+    "out": "2027-06-25",
+    "ret": "2027-07-25",
+    "recheck": false,
+    "trip": "VN",
+    "status": "ok",
+    "total": 724.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "LF1",
+    "out": "2027-05-20",
+    "ret": "2027-06-19",
+    "recheck": false,
+    "trip": "LF",
+    "status": "no_results",
+    "message": "Antwort ohne Preise"
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 71
  }
 ]
