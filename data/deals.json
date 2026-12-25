@@ -6709,5 +6709,158 @@
   "notified": false,
   "key": "b26af93a00bfb729",
   "duplicate": true
+ },
+ {
+  "ts": "2026-12-25T12:15:47Z",
+  "variant": "D2",
+  "out": "2027-06-15",
+  "ret": "2027-07-15",
+  "offer": {
+   "price": 735.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 332",
+      "from": "FRA",
+      "dep": "2027-06-15 14:05",
+      "to": "CAN",
+      "arr": "2027-06-16 07:30",
+      "duration_min": 685,
+      "overnight": true
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8335",
+      "from": "CAN",
+      "dep": "2027-06-16 15:10",
+      "to": "BKI",
+      "arr": "2027-06-16 18:20",
+      "duration_min": 190,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CAN",
+      "duration_min": 460,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1335,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp-EgoyMDI3LTA2LTE1Ih8KA0ZSQRIKMjAyNy0wNi0xNRoDQ0FOKgJDWjIDMzMyIiAKA0NBThIKMjAyNy0wNi0xNhoDQktJKgJDWjIEODMzNSgCagcIARIDRlJBagcIARIDRFVTagcIARIDTVVDagcIARIDQkVScgcIARIDQktJGjsSCjIwMjctMDctMTUoAmoHCAESA1RXVXIHCAESA0ZSQXIHCAESA0RVU3IHCAESA01VQ3IHCAESA0JFUkABSAFwAZgBAw&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "D2",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Malaysia Airlines",
+      "flight_number": "MH 2661",
+      "from": "TWU",
+      "dep": "2027-07-15 11:00",
+      "to": "KUL",
+      "arr": "2027-07-15 13:50",
+      "duration_min": 170,
+      "overnight": false
+     },
+     {
+      "airline": "Malaysia Airlines",
+      "flight_number": "MH 160",
+      "from": "KUL",
+      "dep": "2027-07-15 21:00",
+      "to": "DOH",
+      "arr": "2027-07-15 23:30",
+      "duration_min": 450,
+      "overnight": false
+     },
+     {
+      "airline": "Qatar Airways",
+      "flight_number": "QR 69",
+      "from": "DOH",
+      "dep": "2027-07-16 01:55",
+      "to": "FRA",
+      "arr": "2027-07-16 07:15",
+      "duration_min": 380,
+      "overnight": true
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "KUL",
+      "duration_min": 430,
+      "overnight": false
+     },
+     {
+      "airport": "DOH",
+      "duration_min": 145,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1575,
+    "airlines": [
+     "Malaysia Airlines",
+     "Qatar Airways"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 735.0,
+    "book_with": "China Southern, Flightnetwork",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [],
+    "extensions": [],
+    "bag_cost": null,
+    "bag_note": null,
+    "baggage_text": ""
+   },
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1200.0,
+   "score_parts": [
+    "+220 € Inland/Fähren (Mitte)",
+    "+22 € Reisezeit 22 h 15 min",
+    "+62 € Reisezeit 26 h 15 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 855.0,
+   "effective": 855.0,
+   "bag_cost": 120.0,
+   "bag_note": "unbekannt – 120 € Zuschlag angesetzt",
+   "tier": "EXTREM GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 33.2,
+   "pct_below_ref": 33.2,
+   "reference": 1279.0,
+   "baseline": 1279.0,
+   "reasons": [
+    "33 % unter beobachtetes Niveau (Median 1279 €)"
+   ],
+   "notify": true,
+   "access_cost": 0.0,
+   "access_notes": [],
+   "separate_tickets": false,
+   "ground_min": 122,
+   "ground_max": 318,
+   "ground_open": [],
+   "trip": "D"
+  },
+  "notified": false,
+  "key": "ca5046d2396c9c81",
+  "duplicate": true
  }
 ]
