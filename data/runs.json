@@ -6223,5 +6223,62 @@
    "discord"
   ],
   "budget_left": 62
+ },
+ {
+  "ts": "2026-12-25T21:57:26Z",
+  "status": "ok",
+  "searches": 3,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "56 Suchen übrig (SerpApi-Konto), 13 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "TH1",
+    "out": "2027-04-05",
+    "ret": "2027-05-05",
+    "recheck": true,
+    "trip": "TH",
+    "status": "ok",
+    "total": 563.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Oman Air"
+    ]
+   },
+   {
+    "variant": "LF3",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 983.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Etihad",
+     "Garuda Indonesia"
+    ]
+   },
+   {
+    "variant": "VN3",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "VN",
+    "status": "ok",
+    "total": 1083.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "China Southern"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 56
  }
 ]
