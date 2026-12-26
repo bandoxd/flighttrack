@@ -6862,5 +6862,163 @@
   "notified": false,
   "key": "ca5046d2396c9c81",
   "duplicate": true
+ },
+ {
+  "ts": "2026-12-26T11:42:31Z",
+  "variant": "C1",
+  "out": "2027-06-15",
+  "ret": "2027-07-15",
+  "offer": {
+   "price": 772.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 332",
+      "from": "FRA",
+      "dep": "2027-06-15 14:05",
+      "to": "CAN",
+      "arr": "2027-06-16 07:30",
+      "duration_min": 685,
+      "overnight": true
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8137",
+      "from": "CAN",
+      "dep": "2027-06-16 17:45",
+      "to": "SUB",
+      "arr": "2027-06-16 22:00",
+      "duration_min": 315,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CAN",
+      "duration_min": 615,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1615,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp-EgoyMDI3LTA2LTE1Ih8KA0ZSQRIKMjAyNy0wNi0xNRoDQ0FOKgJDWjIDMzMyIiAKA0NBThIKMjAyNy0wNi0xNhoDU1VCKgJDWjIEODEzNygCagcIARIDRlJBagcIARIDRFVTagcIARIDTVVDagcIARIDQkVScgcIARIDU1VCGjsSCjIwMjctMDctMTUoAmoHCAESA0RQU3IHCAESA0ZSQXIHCAESA0RVU3IHCAESA01VQ3IHCAESA0JFUkABSAFwAZgBAw&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C1",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Garuda Indonesia",
+      "flight_number": "GA 415",
+      "from": "DPS",
+      "dep": "2027-07-15 20:40",
+      "to": "CGK",
+      "arr": "2027-07-15 21:40",
+      "duration_min": 120,
+      "overnight": false
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 359",
+      "from": "CGK",
+      "dep": "2027-07-16 00:45",
+      "to": "DXB",
+      "arr": "2027-07-16 05:30",
+      "duration_min": 465,
+      "overnight": true
+     },
+     {
+      "airline": "Emirates",
+      "flight_number": "EK 49",
+      "from": "DXB",
+      "dep": "2027-07-16 08:50",
+      "to": "MUC",
+      "arr": "2027-07-16 13:15",
+      "duration_min": 385,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CGK",
+      "duration_min": 185,
+      "overnight": false
+     },
+     {
+      "airport": "DXB",
+      "duration_min": 200,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1355,
+    "airlines": [
+     "Emirates",
+     "Garuda Indonesia"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 772.0,
+    "book_with": "China Southern, Emirates",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [],
+    "extensions": [],
+    "bag_cost": null,
+    "bag_note": null,
+    "baggage_text": ""
+   },
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1508.0,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)",
+    "+69 € Reisezeit 26 h 55 min",
+    "+26 € Reisezeit 22 h 35 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 892.0,
+   "effective": 932.0,
+   "bag_cost": 120.0,
+   "bag_note": "unbekannt – 120 € Zuschlag angesetzt",
+   "tier": "ZU TEUER",
+   "good_connection": false,
+   "issues": [
+    "langer Umstieg CAN (10 h 15 min)",
+    "über der Grenze von 880 € – keine Meldung"
+   ],
+   "pct_below_baseline": 43.0,
+   "pct_below_ref": 43.0,
+   "reference": null,
+   "baseline": 1565.5,
+   "reasons": [],
+   "notify": false,
+   "access_cost": 40.0,
+   "access_notes": [
+    "Ankunft MUC (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": false,
+  "key": "1f55ed193fd1afda"
  }
 ]
