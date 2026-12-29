@@ -6656,5 +6656,75 @@
    "discord"
   ],
   "budget_left": 28
+ },
+ {
+  "ts": "2026-12-29T13:34:12Z",
+  "status": "ok",
+  "searches": 4,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "24 Suchen übrig (SerpApi-Konto), 5 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "TH1",
+    "out": "2027-04-05",
+    "ret": "2027-05-05",
+    "recheck": true,
+    "trip": "TH",
+    "status": "ok",
+    "total": 563.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Oman Air"
+    ]
+   },
+   {
+    "variant": "D2",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 988.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Etihad",
+     "Malaysia Airlines"
+    ]
+   },
+   {
+    "variant": "C2",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 849.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "D1",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 760.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "China Southern"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 24
  }
 ]
