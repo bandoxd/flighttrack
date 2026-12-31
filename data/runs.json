@@ -6971,5 +6971,104 @@
    "discord"
   ],
   "budget_left": 244
+ },
+ {
+  "ts": "2026-12-31T13:09:22Z",
+  "status": "ok",
+  "searches": 6,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "234 Suchen übrig (SerpApi-Konto), 1 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "TH1",
+    "out": "2027-04-05",
+    "ret": "2027-05-05",
+    "recheck": true,
+    "trip": "TH",
+    "status": "ok",
+    "total": 563.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Oman Air"
+    ]
+   },
+   {
+    "variant": "PH1",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 1125.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Condor",
+     "Etihad",
+     "Philippine Airlines"
+    ]
+   },
+   {
+    "variant": "LF3",
+    "out": "2027-05-20",
+    "ret": "2027-06-19",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 966.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Etihad",
+     "Garuda Indonesia"
+    ]
+   },
+   {
+    "variant": "C1",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 869.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates",
+     "Garuda Indonesia"
+    ]
+   },
+   {
+    "variant": "D2",
+    "out": "2027-04-15",
+    "ret": "2027-05-15",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 1002.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "VN3",
+    "out": "2027-06-01",
+    "ret": "2027-07-01",
+    "recheck": false,
+    "trip": "VN",
+    "status": "ok",
+    "total": 865.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "China Southern"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 234
  }
 ]
