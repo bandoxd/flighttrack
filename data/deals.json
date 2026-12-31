@@ -7789,5 +7789,405 @@
   },
   "notified": false,
   "key": "332f00a81f81d69c"
+ },
+ {
+  "ts": "2026-12-31T22:40:34Z",
+  "variant": "D1",
+  "out": "2027-06-15",
+  "ret": "2027-07-15",
+  "offer": {
+   "price": 511.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 332",
+      "from": "FRA",
+      "dep": "2027-06-15 12:25",
+      "to": "CAN",
+      "arr": "2027-06-16 05:50",
+      "duration_min": 685,
+      "overnight": true
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8335",
+      "from": "CAN",
+      "dep": "2027-06-16 15:10",
+      "to": "BKI",
+      "arr": "2027-06-16 18:20",
+      "duration_min": 190,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CAN",
+      "duration_min": 560,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1435,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp8EgoyMDI3LTA2LTE1Ih8KA0ZSQRIKMjAyNy0wNi0xNRoDQ0FOKgJDWjIDMzMyIiAKA0NBThIKMjAyNy0wNi0xNhoDQktJKgJDWjIEODMzNWoHCAESA0ZSQWoHCAESA0RVU2oHCAESA01VQ2oHCAESA0JFUnIHCAESA0JLSRo7EgoyMDI3LTA3LTE1KAJqBwgBEgNCS0lyBwgBEgNGUkFyBwgBEgNEVVNyBwgBEgNNVUNyBwgBEgNCRVJAAUgBcAGYAQE&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "D1",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 8336",
+      "from": "BKI",
+      "dep": "2027-07-15 19:20",
+      "to": "CAN",
+      "arr": "2027-07-15 22:45",
+      "duration_min": 205,
+      "overnight": false
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 6041",
+      "from": "CAN",
+      "dep": "2027-07-16 08:10",
+      "to": "URC",
+      "arr": "2027-07-16 13:10",
+      "duration_min": 300,
+      "overnight": false
+     },
+     {
+      "airline": "China Southern",
+      "flight_number": "CZ 6041",
+      "from": "URC",
+      "dep": "2027-07-16 15:15",
+      "to": "FRA",
+      "arr": "2027-07-16 17:20",
+      "duration_min": 485,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "CAN",
+      "duration_min": 565,
+      "overnight": false
+     },
+     {
+      "airport": "URC",
+      "duration_min": 125,
+      "overnight": false
+     }
+    ],
+    "stops": 2,
+    "duration_min": 1680,
+    "airlines": [
+     "China Southern"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 511.0,
+    "book_with": "lastminute.com",
+    "option_title": "",
+    "is_separate": false,
+    "direct": false,
+    "baggage": [
+     "1 free carry-on"
+    ],
+    "extensions": [],
+    "bag_cost": null,
+    "bag_note": null,
+    "baggage_text": "1 free carry-on"
+   },
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1038.17,
+   "score_parts": [
+    "+248 € Inland/Fähren (Mitte)",
+    "+39 € Reisezeit 23 h 55 min",
+    "+80 € Reisezeit 28 h 00 min",
+    "+40 € 2 Umstiege"
+   ],
+   "total": 631.0,
+   "effective": 631.0,
+   "bag_cost": 120.0,
+   "bag_note": "unbekannt – 120 € Zuschlag angesetzt",
+   "tier": "EXTREM GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 33.2,
+   "pct_below_ref": 33.2,
+   "reference": 944.0,
+   "baseline": 944.0,
+   "reasons": [
+    "33 % unter beobachtetes Niveau (Median 944 €)"
+   ],
+   "notify": true,
+   "access_cost": 0.0,
+   "access_notes": [],
+   "separate_tickets": false,
+   "ground_min": 133,
+   "ground_max": 363,
+   "ground_open": [],
+   "trip": "D"
+  },
+  "notified": false,
+  "key": "f671429d45763810",
+  "duplicate": true
+ },
+ {
+  "ts": "2026-12-31T22:40:34Z",
+  "variant": "C3",
+  "out": "2027-05-05",
+  "ret": "2027-06-04",
+  "offer": {
+   "price": 720.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Qatar Airways",
+      "flight_number": "QR 86",
+      "from": "DUS",
+      "dep": "2027-05-05 17:05",
+      "to": "DOH",
+      "arr": "2027-05-06 00:05",
+      "duration_min": 360,
+      "overnight": false
+     },
+     {
+      "airline": "Qatar Airways",
+      "flight_number": "QR 956",
+      "from": "DOH",
+      "dep": "2027-05-06 03:05",
+      "to": "CGK",
+      "arr": "2027-05-06 15:35",
+      "duration_min": 510,
+      "overnight": true
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DOH",
+      "duration_min": 180,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1050,
+    "airlines": [
+     "Qatar Airways"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAhp6EgoyMDI3LTA1LTA1Ih4KA0RVUxIKMjAyNy0wNS0wNRoDRE9IKgJRUjICODYiHwoDRE9IEgoyMDI3LTA1LTA2GgNDR0sqAlFSMgM5NTZqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNDR0saOxIKMjAyNy0wNi0wNCgCagcIARIDRFBTcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAED&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C3",
+   "return_leg": {
+    "segments": [
+     {
+      "airline": "Qatar Airways",
+      "flight_number": "QR 961",
+      "from": "DPS",
+      "dep": "2027-06-04 00:35",
+      "to": "DOH",
+      "arr": "2027-06-04 04:45",
+      "duration_min": 550,
+      "overnight": true
+     },
+     {
+      "airline": "Qatar Airways",
+      "flight_number": "QR 57",
+      "from": "DOH",
+      "dep": "2027-06-04 09:35",
+      "to": "MUC",
+      "arr": "2027-06-04 14:35",
+      "duration_min": 360,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DOH",
+      "duration_min": 290,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1200,
+    "airlines": [
+     "Qatar Airways"
+    ],
+    "self_transfer": false
+   },
+   "booking": {
+    "found": true,
+    "separate_tickets": false,
+    "split_options_seen": false,
+    "price": 720.0,
+    "book_with": "Qatar Airways",
+    "option_title": "",
+    "is_separate": false,
+    "direct": true,
+    "baggage": [
+     "1 free carry-on",
+     "2 free checked bags"
+    ],
+    "extensions": [],
+    "cheapest_other": {
+     "book_with": "lastminute.com",
+     "price": 716.0
+    },
+    "bag_cost": 0.0,
+    "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+    "baggage_text": "1 free carry-on | 2 free checked bags"
+   },
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "verified": true,
+   "verify_notes": []
+  },
+  "eval": {
+   "score": 1241.0,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)"
+   ],
+   "total": 720.0,
+   "effective": 800.0,
+   "bag_cost": 0.0,
+   "bag_note": "inklusive (laut Buchungsoption verifiziert)",
+   "tier": "GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": null,
+   "pct_below_ref": null,
+   "reference": null,
+   "baseline": null,
+   "reasons": [
+    "750–850 € mit guter Verbindung"
+   ],
+   "notify": true,
+   "access_cost": 80.0,
+   "access_notes": [
+    "Abflug DUS (+40 € Anreise)",
+    "Ankunft MUC (+40 € Heimreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Jakarta → Surabaya (Zug/Inlandsflug)",
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": true,
+  "key": "b2c4928e3e135bdd",
+  "channels": [
+   "discord"
+  ]
+ },
+ {
+  "ts": "2026-12-31T22:40:34Z",
+  "variant": "C2",
+  "out": "2027-05-05",
+  "ret": "2027-06-04",
+  "offer": {
+   "price": 746.0,
+   "leg": {
+    "segments": [
+     {
+      "airline": "Qatar Airways",
+      "flight_number": "QR 58",
+      "from": "MUC",
+      "dep": "2027-05-05 16:20",
+      "to": "DOH",
+      "arr": "2027-05-05 22:50",
+      "duration_min": 330,
+      "overnight": false
+     },
+     {
+      "airline": "Qatar Airways",
+      "flight_number": "QR 960",
+      "from": "DOH",
+      "dep": "2027-05-06 07:50",
+      "to": "DPS",
+      "arr": "2027-05-06 22:40",
+      "duration_min": 590,
+      "overnight": false
+     }
+    ],
+    "layovers": [
+     {
+      "airport": "DOH",
+      "duration_min": 540,
+      "overnight": false
+     }
+    ],
+    "stops": 1,
+    "duration_min": 1460,
+    "airlines": [
+     "Qatar Airways"
+    ],
+    "self_transfer": false
+   },
+   "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=de&curr=EUR&tfs=CBwQAho7EgoyMDI3LTA1LTA1KAJqBwgBEgNGUkFqBwgBEgNEVVNqBwgBEgNNVUNqBwgBEgNCRVJyBwgBEgNEUFMaOxIKMjAyNy0wNi0wNCgCagcIARIDRFBTcgcIARIDRlJBcgcIARIDRFVTcgcIARIDTVVDcgcIARIDQkVSQAFIAXABmAEB&tfu=EgIIAQ",
+   "typical": null,
+   "_variant": "C2",
+   "verified": false,
+   "verify_notes": [
+    "Budget: Rückflug nicht verifiziert",
+    "keine Buchungsoptionen verfügbar"
+   ]
+  },
+  "eval": {
+   "score": 1270.33,
+   "score_parts": [
+    "+441 € Inland/Fähren (Mitte)",
+    "+43 € Reisezeit 24 h 20 min"
+   ],
+   "total": 746.0,
+   "effective": 786.0,
+   "bag_cost": 0.0,
+   "bag_note": "wahrscheinlich inklusive (Airline-Standard, nicht verifiziert)",
+   "tier": "GUT",
+   "good_connection": true,
+   "issues": [],
+   "pct_below_baseline": 3.2,
+   "pct_below_ref": 3.2,
+   "reference": null,
+   "baseline": 771.0,
+   "reasons": [
+    "750–850 € mit guter Verbindung"
+   ],
+   "notify": true,
+   "access_cost": 40.0,
+   "access_notes": [
+    "Abflug MUC (+40 € Anreise)"
+   ],
+   "separate_tickets": false,
+   "ground_min": 302,
+   "ground_max": 580,
+   "ground_open": [
+    "Bali → Surabaya (Inlandsflug/Zug, für Start auf Java)",
+    "Gilimanuk → Pemuteran (Transfer)",
+    "Pemuteran → Denpasar (Transfer)"
+   ],
+   "trip": "C"
+  },
+  "notified": true,
+  "key": "962bcd8306f36989",
+  "channels": [
+   "discord"
+  ]
  }
 ]

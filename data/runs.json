@@ -7070,5 +7070,103 @@
    "discord"
   ],
   "budget_left": 234
+ },
+ {
+  "ts": "2026-12-31T22:40:34Z",
+  "status": "ok",
+  "searches": 6,
+  "verifications": 4,
+  "errors": [],
+  "notes": [
+   "228 Suchen übrig (SerpApi-Konto), 1 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "PH2",
+    "out": "2027-04-01",
+    "ret": "2027-05-01",
+    "recheck": false,
+    "trip": "PH",
+    "status": "ok",
+    "total": 818.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "LF2",
+    "out": "2027-05-01",
+    "ret": "2027-05-31",
+    "recheck": false,
+    "trip": "LF",
+    "status": "ok",
+    "total": 783.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Qatar Airways"
+    ]
+   },
+   {
+    "variant": "C3",
+    "out": "2027-05-05",
+    "ret": "2027-06-04",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 720.0,
+    "tier": "GUT",
+    "airlines": [
+     "Qatar Airways"
+    ]
+   },
+   {
+    "variant": "D1",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 675.0,
+    "tier": "GUT",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "C2",
+    "out": "2027-05-05",
+    "ret": "2027-06-04",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 746.0,
+    "tier": "GUT",
+    "airlines": [
+     "Qatar Airways"
+    ]
+   },
+   {
+    "variant": "D1",
+    "out": "2027-04-15",
+    "ret": "2027-05-15",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 944.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "China Southern"
+    ]
+   }
+  ],
+  "notified": [
+   "962bcd8306f36989",
+   "b2c4928e3e135bdd"
+  ],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 228
  }
 ]
