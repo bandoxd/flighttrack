@@ -7225,5 +7225,62 @@
    "discord"
   ],
   "budget_left": 218
+ },
+ {
+  "ts": "2027-01-01T22:45:54Z",
+  "status": "ok",
+  "searches": 3,
+  "verifications": 0,
+  "errors": [],
+  "notes": [
+   "215 Suchen übrig (SerpApi-Konto), 61 Läufe bis Monatsende"
+  ],
+  "results": [
+   {
+    "variant": "VN3",
+    "out": "2027-06-25",
+    "ret": "2027-07-25",
+    "recheck": false,
+    "trip": "VN",
+    "status": "ok",
+    "total": 727.0,
+    "tier": "NORMAL",
+    "airlines": [
+     "Emirates"
+    ]
+   },
+   {
+    "variant": "C1",
+    "out": "2027-06-15",
+    "ret": "2027-07-15",
+    "recheck": false,
+    "trip": "C",
+    "status": "ok",
+    "total": 840.0,
+    "tier": "GUT",
+    "airlines": [
+     "China Southern"
+    ]
+   },
+   {
+    "variant": "D2",
+    "out": "2027-05-15",
+    "ret": "2027-06-14",
+    "recheck": false,
+    "trip": "D",
+    "status": "ok",
+    "total": 1149.0,
+    "tier": "ZU TEUER",
+    "airlines": [
+     "Batik Air",
+     "Qatar Airways"
+    ]
+   }
+  ],
+  "notified": [],
+  "channels": [
+   "discord"
+  ],
+  "budget_left": 215
  }
 ]
